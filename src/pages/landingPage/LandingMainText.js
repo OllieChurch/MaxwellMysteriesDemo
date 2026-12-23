@@ -32,7 +32,7 @@ function LandingMainText({gameState}) {
     return (
         <PaperPanel extraClasses={`landing_infoPanel`}>
             <h4 className="welcome">
-                {gameState === 'winGame' ? 'Congratulatons' : 'Welcome'} Detectives
+                {gameState === 'winGame' ? 'Congratulations' : 'Welcome'} Detectives
             </h4>
             <h3 className={`${gameState}_title`}>{titleText}</h3>
             <TextParagraphs extraClasses={`${gameState}_text`} text={bodyText} />
