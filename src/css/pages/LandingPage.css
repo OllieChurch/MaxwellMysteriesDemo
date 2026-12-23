@@ -70,7 +70,10 @@
 .landing_panel-about p { font-size: 1.25rem; }
 .landing_panel-start { grid-area: star; }
 .landing_btn { font-size: 1.75rem; }
-.landing_btn-link { text-decoration: none; }
+.landing_btn-link {
+    letter-spacing: normal;
+    text-decoration: none;
+}
 
 .diamondNewspaper {
     grid-area: news;
