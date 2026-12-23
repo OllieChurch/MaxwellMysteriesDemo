@@ -2,7 +2,6 @@ import { useContext, useEffect } from "react"
 import '../../css/pages/LandingPage.css'
 import '../../css/animations.css'
 
-import useOpenNewTab from '../../hooks/useOpenNewTab'
 import useTogglePopUp from '../../hooks/useTogglePopUp'
 
 import {UnmountContextProvider} from '../../context/UnmountContext'
@@ -15,13 +14,12 @@ import OptionsMenu from '../../components/OptionsMenu'
 import newspaperImg from '../../images/foldedPaper-double.png'
 
 import LandingMainText from './LandingMainText'
-import Website from './Website'
+import AboutSeries from './AboutSeries'
 import StartGame from './StartGame'
 
 function LandingPage() {
     const {playerStats, updatePlayerStats} = useContext(PlayerStatsContext)
     const {gameState} = playerStats
-    const {openTab} = useOpenNewTab()
     const {isPopUpOpen, togglePopUp, isMenuOpen, openMenu} = useTogglePopUp()
 
     useEffect(() => {
@@ -48,8 +46,8 @@ function LandingPage() {
             <main className="main-landing">
                 <LandingMainText gameState={gameState} />
                 
-                <BrassPanel extraClasses="landing_panel landing_panel-download">
-                    <Website />
+                <BrassPanel extraClasses="landing_panel landing_panel-about">
+                    <AboutSeries />
                 </BrassPanel>
                 
                 <BrassPanel extraClasses="landing_panel landing_panel-start">
@@ -59,7 +57,6 @@ function LandingPage() {
                 <img
                     className="diamondNewspaper"
                     src={newspaperImg}
-                    onClick={() => openTab('PURCHASE')}
                     alt="a newspaper with the headline 'Priceless Diamond Stolen From City Museum'"
                 />
             </main>

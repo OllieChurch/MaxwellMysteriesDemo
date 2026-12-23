@@ -12,11 +12,9 @@ function LandingMainText({gameState}) {
         bodyText = [
             'Thanks to you we know The Professor is safe! Well done on completing this demo.',
 
-            'There are hours of fun to be had helping Larry Maxwell on his full cases; The Disappearing Diamond and The Kidnapped Professor, with many more to come.',
+            'This was a taste of the two full cases Larry Maxwell took on: The Disappearing Diamond and The Kidnapped Professor.',
 
-            'You can find out more, and purchase a game at Paradox Parlours.',
-
-            'See you at the next mystery!'
+            'Thanks for playing!'
         ]
     } else {
         titleText = 'Instructions - Read Me First'
@@ -34,7 +32,7 @@ function LandingMainText({gameState}) {
     return (
         <PaperPanel extraClasses={`landing_infoPanel`}>
             <h4 className="welcome">
-                {gameState === 'winGame' ? 'Congratulatons' : 'Welcome'} Detectives
+                {gameState === 'winGame' ? 'Congratulations' : 'Welcome'} Detectives
             </h4>
             <h3 className={`${gameState}_title`}>{titleText}</h3>
             <TextParagraphs extraClasses={`${gameState}_text`} text={bodyText} />
