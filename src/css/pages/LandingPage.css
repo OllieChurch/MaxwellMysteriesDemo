@@ -68,6 +68,11 @@
 
 .landing_panel-about { grid-area: load; }
 .landing_panel-about p { font-size: 1.25rem; }
+.landing_panel-about a {
+    color: inherit;
+    font-size: 1.25rem;
+    font-weight: 900;
+}
 .landing_panel-start { grid-area: star; }
 .landing_btn { font-size: 1.75rem; }
 
