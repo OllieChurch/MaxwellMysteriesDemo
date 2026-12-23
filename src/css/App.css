@@ -46,7 +46,8 @@ main {
 
 h1 { font-size: 3rem; }
 
-button {
+button,
+.landing_btn-link {
     background: black;
     color: aliceblue;
     border: none;
@@ -59,7 +60,9 @@ button {
 }
 
 button:hover,
-button:focus { background: firebrick; }
+button:focus,
+.landing_btn-link:hover,
+.landing_btn-link:focus { background: firebrick; }
 
 input {
     font-size: inherit;
